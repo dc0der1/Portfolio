@@ -20,7 +20,23 @@ const PROJECTS = [
     stack: ["Java", "Spring Boot", "Typescript", "Next.js", "React", "TailwindCSS"],
     year: "2026",
     href: "https://sponour.com/",
-  },
+  }, {
+    number: "02", 
+    title: "Forum App", 
+    description: 
+      "This project was a school assignment. Which was to make a community/forum app with a REST API. I made my own REST API in Spring Boot with JWT as authentication and used React Native for the frontend. I'll continue to develop this app so that me, my friends and family can use it. Since we are skeptical about big corporations like discord and if we want a new feature I'll just add it.", 
+    stack: ["Java", "Spring Boot", "React Native", "Javascript"], 
+    year: "2026", 
+    href: "https://github.com/dc0der1/Forum-App-Frontend-", 
+  }, {
+    number: "03", 
+    title: "Dropbox clone API", 
+    description: 
+      "This was my first Spring Boot project and it was also a school assignment. I don't have a frontend that uses this API yet but in this project I did use Hypermedia in the DTOs (Data Transfer Objects).", 
+    stack: ["Java", "Spring Boot"], 
+    year: "2026", 
+    href: "https://github.com/dc0der1/DriverAPI", 
+  }
 ];
 
 export default function App() {
