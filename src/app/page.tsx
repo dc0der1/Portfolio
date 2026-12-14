@@ -1,5 +1,6 @@
 "use client";
 
+import { title } from "process";
 import { useState, useEffect } from "react";
 
 const NAV_LINKS = ["about", "skills", "projects", "contact"];
@@ -16,7 +17,7 @@ const PROJECTS = [
     number: "01",
     title: "Subscription Tracker",
     description:
-      "This project was inspired by me. I had a lot of subscriptions that I didn't need to subscribe to, so I created this fullstack application to help me detect subscriptions. All I have to do is upload my CSV bank statement and the app will detect the subscriptions and save it to the dashboard. It will also send you an email of the subscriptions that are due in the next 3 days as a reminder. Currently it works perfectly with Swedbank CSV files since that's the bank I am using.",
+      "This project was inspired by me. I had a lot of subscriptions that I didn't need to subscribe to, so I created this fullstack application to help me detect subscriptions. All I have to do is upload my CSV bank statement and the app will detect the subscriptions and save it to the dashboard. It will also send you an email of the subscriptions that are due in the next 3 days as a reminder. Currently it works perfectly with Swedbank CSV files since that's the bank I am using. Which funny enough, I found out pretty late that Swedbank already has this feature.",
     stack: ["Java", "Spring Boot", "Typescript", "Next.js", "React", "TailwindCSS"],
     year: "2026",
     href: "https://sponour.com/",
@@ -36,6 +37,14 @@ const PROJECTS = [
     stack: ["Java", "Spring Boot"], 
     year: "2026", 
     href: "https://github.com/dc0der1/DriverAPI", 
+  }, {
+    number: "04", 
+    title: "Job Tracker", 
+    description:
+      "I made this project to help me out to track my future job/internship applications. Due to the amount of applications I send I forget when did I follow up and when did I send it. Also the competition doesn't look that bad.", 
+    stack: ["Java", "Spring Boot", "Typescript", "PostgreSQL", "Docker", "Next.js"], 
+    year: "2026", 
+    href: "https://jobtrackstar.com/", 
   }
 ];
 
