@@ -17,10 +17,10 @@ const PROJECTS = [
     number: "01",
     title: "Subscription Tracker",
     description:
-      "This project was inspired by me. I had a lot of subscriptions that I didn't need to subscribe to, so I created this fullstack application to help me detect subscriptions. All I have to do is upload my CSV bank statement and the app will detect the subscriptions and save it to the dashboard. It will also send you an email of the subscriptions that are due in the next 3 days as a reminder. Currently it works perfectly with Swedbank CSV files since that's the bank I am using. Which funny enough, I found out pretty late that Swedbank already has this feature.",
+      "This was my first fullstack project that I did, which wasn't a school assignment. This project was inspired by me. I had a lot of subscriptions that I didn't need to subscribe to, so I created this fullstack application to help me detect subscriptions. All I have to do is upload my CSV bank statement and the app will detect the subscriptions and save it to the dashboard. It will also send you an email of the subscriptions that are due in the next 3 days as a reminder. Currently it works perfectly with Swedbank CSV files since that's the bank I am using. Which funny enough, I found out pretty late that Swedbank already has this feature. The link should take you to the backend github project because the backend project isn't in production anymore.",
     stack: ["Java", "Spring Boot", "Typescript", "Next.js", "React", "TailwindCSS"],
     year: "2026",
-    href: "https://sponour.com/",
+    href: "https://github.com/dc0der1/SubTracker-Backend",
   }, {
     number: "02", 
     title: "Forum App", 
